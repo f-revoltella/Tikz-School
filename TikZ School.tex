@@ -1,0 +1,42 @@
+\documentclass{article}
+\usepackage{tikz}
+
+\title{TikZ School}
+\author{Federico Revoltella }
+\date{February 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{School Diagram}
+
+\begin{tikzpicture}
+
+\node (school) at (0,4) {School};
+
+\node (class1) at (-3,2) {Class A};
+\node (class2) at (0,2) {Class B};
+\node (class3) at (3,2) {Class C};
+
+\draw (school) -- (class1);
+\draw (school) -- (class2);
+\draw (school) -- (class3);
+
+\node (a1) at (-4,0) {A1};
+\node (a2) at (-2,0) {A2};
+\node (b1) at (-1,0) {B1};
+\node (b2) at (1,0) {B2};
+\node (c1) at (2,0) {C1};
+\node (c2) at (4,0) {C2};
+
+\draw (class1) --  (a1) ;
+\draw  (class1) - - (a2);
+\draw (class2) -- (b1);
+\draw (class2) -- (b2);
+\draw (class3) -- (c1);
+\draw (class3) -- (c2);
+
+ \end{tikzpicture}
+
+\end{document}
